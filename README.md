@@ -9,7 +9,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=67e8f9)](https://portfolio-2026.andyrasoanaivo43.workers.dev/)
-[![Email](https://img.shields.io/badge/✉️_CONTACT-101827?style=for-the-badge&logo=gmail&logoColor=f6cf73)](mailto:andyrasoanaiva43@gmail.com)
+[![Email](https://img.shields.io/badge/✉️_CONTACT-101827?style=for-the-badge&logo=gmail&logoColor=f6cf73)](mailto:andyrasoanaivo43@gmail.com)
 [![Followers](https://img.shields.io/github/followers/Noctis43?style=for-the-badge&logo=github&color=101827&labelColor=101827&label=FOLLOWERS&logoColor=f6cf73)](https://github.com/Noctis43)
 [![Visitors](https://komarev.com/ghpvc/?username=Noctis43&style=for-the-badge&color=101827&label=VISITEURS)](https://github.com/Noctis43)
 
