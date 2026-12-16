@@ -9,7 +9,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=67e8f9)](https://portfolio-2026.andyrasoanaivo43.workers.dev/)
-[![Email](https://img.shields.io/badge/✉️_CONTACT-101827?style=for-the-badge&logo=gmail&logoColor=f6cf73)](mailto:andyrasoanaivo43@gmail.com)
+[![Email](https://img.shields.io/badge/✉️_CONTACT-101827?style=for-the-badge&logo=gmail&logoColor=f6cf73)](mailto:andyrasoanaiva43@gmail.com)
 [![Followers](https://img.shields.io/github/followers/Noctis43?style=for-the-badge&logo=github&color=101827&labelColor=101827&label=FOLLOWERS&logoColor=f6cf73)](https://github.com/Noctis43)
 [![Visitors](https://komarev.com/ghpvc/?username=Noctis43&style=for-the-badge&color=101827&label=VISITEURS)](https://github.com/Noctis43)
 
@@ -49,9 +49,9 @@
 | Domaines | Technologies |
 |:---:|:---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=java,js,ts,python" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,angular,html,css" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring,django" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,angular,html,css" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,prisma" /> |
 | **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,electron,redis" /> |
 
 </div>
