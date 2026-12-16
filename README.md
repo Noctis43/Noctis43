@@ -141,10 +141,10 @@
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
-  </picture>
+  <a href=".github/workflows/snake.yml">
+    <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake — generated daily by the snake workflow"/>
+  </a>
+  <sub>Snake des contributions généré quotidiennement par le <a href=".github/workflows/snake.yml">workflow GitHub Actions</a>.</sub>
 </div>
 
 ---
