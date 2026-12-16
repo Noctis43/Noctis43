@@ -17,14 +17,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake
+      - name: Generate light and dark snakes
         uses: Platane/snk@v3
         with:
           github_user_name: Noctis43
           outputs: |
-            dist/snake.svg
+            dist/snake.svg?color_snake=#0891b2&color_dots=#ebedf0,#cbd5e1,#67e8f9,#0891b2,#164e63
+            dist/snake-dark.svg?color_snake=#f6cf73&color_dots=#1e293b,#334155,#0e7490,#0891b2,#67e8f9
 
-      - name: Publish Snake
+      - name: Publish snake SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
