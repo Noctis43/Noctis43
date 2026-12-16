@@ -1,22 +1,22 @@
 # Noctis43 — RASOANAIVO Andriantsoa Andy
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Noctis43/Noctis43/main/assets/banner.svg](https://raw.githubusercontent.com/Noctis43/Noctis43/main/assets/banner.svg)" width="100%" alt="Andy Rasoanaivo - Software Developer"/>
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/main/assets/banner.svg" width="100%" alt="Andy Rasoanaivo - Software Developer"/>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://portfolio-2026.andyrasoanaivo43.workers.dev/](https://portfolio-2026.andyrasoanaivo43.workers.dev/)">
-&#x20;   \<img src="[https://img.shields.io/badge/D%C3%A9couvrir_mes_projets-2b2b29?style=for-the-badge&logo=googlechrome&logoColor=f3efe7](https://img.shields.io/badge/D%C3%A9couvrir_mes_projets-2b2b29?style=for-the-badge\&logo=googlechrome\&logoColor=f3efe7)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://portfolio-2026.andyrasoanaivo43.workers.dev/](https://portfolio-2026.andyrasoanaivo43.workers.dev/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Mon_Portfolio-c9b98a?style=for-the-badge&logo=readme&logoColor=2b2b29](https://img.shields.io/badge/Mon_Portfolio-c9b98a?style=for-the-badge\&logo=readme\&logoColor=2b2b29)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://portfolio-2026.andyrasoanaivo43.workers.dev/">
+    <img src="https://img.shields.io/badge/D%C3%A9couvrir_mes_projets-2b2b29?style=for-the-badge&logo=googlechrome&logoColor=f3efe7" alt="Découvrir mes projets"/>
+  </a>
+  <a href="https://portfolio-2026.andyrasoanaivo43.workers.dev/">
+    <img src="https://img.shields.io/badge/Mon_Portfolio-c9b98a?style=for-the-badge&logo=readme&logoColor=2b2b29" alt="Mon portfolio"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Noctis43&label=Visiteurs&color=9a8a64&style=flat-square](https://komarev.com/ghpvc/?username=Noctis43\&label=Visiteurs\&color=9a8a64\&style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/Noctis43?style=flat-square&color=9a8a64&labelColor=2b2b29&label=Followers](https://img.shields.io/github/followers/Noctis43?style=flat-square\&color=9a8a64\&labelColor=2b2b29\&label=Followers)"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Noctis43&label=Visiteurs&color=9a8a64&style=flat-square" alt="Nombre de visiteurs"/>
+  <img src="https://img.shields.io/github/followers/Noctis43?style=flat-square&color=9a8a64&labelColor=2b2b29&label=Followers" alt="GitHub followers"/>
+</p>
 
 ---
 
@@ -34,7 +34,7 @@ Je recherche un **stage de 6 mois en développement Full-Stack / logiciel** afin
 - **Établissement :** ESMIA Innovation
 - **Localisation :** Madagascar 🇲🇬
 - **Portfolio :** [Découvrir mon portfolio](https://portfolio-2026.andyrasoanaivo43.workers.dev/)
-- **Email :** [andyrasoanaivo43@gmail.com](mailto\:andyrasoanaivo43@gmail.com)
+- **Email :** [andyrasoanaivo43@gmail.com](mailto:andyrasoanaivo43@gmail.com)
 
 ---
 
@@ -42,13 +42,13 @@ Je recherche un **stage de 6 mois en développement Full-Stack / logiciel** afin
 
 ### Langages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,js,ts,python](https://skillicons.dev/icons?i=java,js,ts,python)" /> \</p>
+<p><img src="https://skillicons.dev/icons?i=java,js,ts,python" alt="Java, JavaScript, TypeScript et Python"/></p>
 
 `Java` `JavaScript` `TypeScript` `Python` `SQL`
 
 ### Backend & API
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,django](https://skillicons.dev/icons?i=nodejs,express,spring,django)" /> \</p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,spring,django" alt="Node.js, Express, Spring et Django"/></p>
 
 - Node.js & Express
 - Java EE (JSP, Servlets)
@@ -58,7 +58,7 @@ Je recherche un **stage de 6 mois en développement Full-Stack / logiciel** afin
 
 ### Frontend
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,vite,angular,html,css](https://skillicons.dev/icons?i=react,vite,angular,html,css)" /> \</p>
+<p><img src="https://skillicons.dev/icons?i=react,vite,angular,html,css" alt="React, Vite, Angular, HTML et CSS"/></p>
 
 - React & Vite
 - Angular
@@ -66,7 +66,7 @@ Je recherche un **stage de 6 mois en développement Full-Stack / logiciel** afin
 
 ### Bases de données & ORM
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma](https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma)" /> \</p>
+<p><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma" alt="MySQL, PostgreSQL, SQLite et Prisma"/></p>
 
 - MySQL
 - PostgreSQL
@@ -84,7 +84,7 @@ Je recherche un **stage de 6 mois en développement Full-Stack / logiciel** afin
 
 ### Outils & Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,electron,redis](https://skillicons.dev/icons?i=git,github,docker,linux,electron,redis)" /> \</p>
+<p><img src="https://skillicons.dev/icons?i=git,github,docker,linux,electron,redis" alt="Git, GitHub, Docker, Linux, Electron et Redis"/></p>
 
 - Git & GitHub
 - Electron
@@ -148,23 +148,33 @@ Application immobilière permettant de faciliter la recherche, la gestion et la 
 
 ## Activité GitHub
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Noctis43&show_icons=true&bg_color=f3efe7&title_color=2b2b29&text_color=6b6760&icon_color=9a8a64&border_color=d9d1bd](https://github-readme-stats.vercel.app/api?username=Noctis43\&show_icons=true\&bg_color=f3efe7\&title_color=2b2b29\&text_color=6b6760\&icon_color=9a8a64\&border_color=d9d1bd)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Noctis43&layout=compact&bg_color=f3efe7&title_color=2b2b29&text_color=6b6760&border_color=d9d1bd](https://github-readme-stats.vercel.app/api/top-langs/?username=Noctis43\&layout=compact\&bg_color=f3efe7\&title_color=2b2b29\&text_color=6b6760\&border_color=d9d1bd)" height="165"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Noctis43&show_icons=true&bg_color=f3efe7&title_color=2b2b29&text_color=6b6760&icon_color=9a8a64&border_color=d9d1bd" height="165" alt="GitHub statistiques"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noctis43&layout=compact&bg_color=f3efe7&title_color=2b2b29&text_color=6b6760&border_color=d9d1bd" height="165" alt="Langages les plus utilisés"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Noctis43&background=f3efe7&border=d9d1bd&ring=9a8a64&fire=9a8a64&currStreakNum=2b2b29&sideNums=2b2b29&currStreakLabel=9a8a64&sideLabels=6b6760&dates=6b6760](https://streak-stats.demolab.com?user=Noctis43\&background=f3efe7\&border=d9d1bd\&ring=9a8a64\&fire=9a8a64\&currStreakNum=2b2b29\&sideNums=2b2b29\&currStreakLabel=9a8a64\&sideLabels=6b6760\&dates=6b6760)"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Noctis43&background=f3efe7&border=d9d1bd&ring=9a8a64&fire=9a8a64&currStreakNum=2b2b29&sideNums=2b2b29&currStreakLabel=9a8a64&sideLabels=6b6760&dates=6b6760" alt="Séquence de contributions GitHub"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg](https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg)" width="100%" alt="GitHub Contribution Snake"/>
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
+</p>
 
 ---
 
 ## Me contacter
 
-\<p align="center">   \<a href="mailto\:andyrasoanaivo43\@gmail.com">     \<img src="[https://img.shields.io/badge/Me_contacter-2b2b29?style=for-the-badge&logo=gmail&logoColor=c9b98a](https://img.shields.io/badge/Me_contacter-2b2b29?style=for-the-badge\&logo=gmail\&logoColor=c9b98a)"/>   \</a>   \<a href="[https://portfolio-2026.andyrasoanaivo43.workers.dev/](https://portfolio-2026.andyrasoanaivo43.workers.dev/)">     \<img src="[https://img.shields.io/badge/Portfolio-c9b98a?style=for-the-badge&logo=googlechrome&logoColor=2b2b29](https://img.shields.io/badge/Portfolio-c9b98a?style=for-the-badge\&logo=googlechrome\&logoColor=2b2b29)"/>   \</a> \</p>
+<p align="center">
+  <a href="mailto:andyrasoanaivo43@gmail.com">
+    <img src="https://img.shields.io/badge/Me_contacter-2b2b29?style=for-the-badge&logo=gmail&logoColor=c9b98a" alt="Me contacter"/>
+  </a>
+  <a href="https://portfolio-2026.andyrasoanaivo43.workers.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-c9b98a?style=for-the-badge&logo=googlechrome&logoColor=2b2b29" alt="Portfolio"/>
+  </a>
+</p>
 
-\<p align="center">   \<i>Software Development · Full-Stack · Génie logiciel\</i>\<br/>   Madagascar 🇲🇬 \</p>
+<p align="center">
+  <i>Software Development · Full-Stack · Génie logiciel</i><br/>
+  Madagascar 🇲🇬
+</p>
