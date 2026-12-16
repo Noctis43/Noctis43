@@ -1,180 +1,165 @@
-# Noctis43 — RASOANAIVO Andriantsoa Andy
+<!-- ╭─────────────────────────────── HERO ───────────────────────────────╮ -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/main/assets/banner.svg" width="100%" alt="Andy Rasoanaivo - Software Developer"/>
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/main/assets/banner.svg" width="100%" alt="RASOANAIVO Andriantsoa Andy — Software Engineer"/>
+</div>
 
-<p align="center">
-  <a href="https://portfolio-2026.andyrasoanaivo43.workers.dev/">
-    <img src="https://img.shields.io/badge/D%C3%A9couvrir_mes_projets-2b2b29?style=for-the-badge&logo=googlechrome&logoColor=f3efe7" alt="Découvrir mes projets"/>
-  </a>
-  <a href="https://portfolio-2026.andyrasoanaivo43.workers.dev/">
-    <img src="https://img.shields.io/badge/Mon_Portfolio-c9b98a?style=for-the-badge&logo=readme&logoColor=2b2b29" alt="Mon portfolio"/>
-  </a>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Noctis43&label=Visiteurs&color=9a8a64&style=flat-square" alt="Nombre de visiteurs"/>
-  <img src="https://img.shields.io/github/followers/Noctis43?style=flat-square&color=9a8a64&labelColor=2b2b29&label=Followers" alt="GitHub followers"/>
-</p>
+<div align="center">
 
----
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=67e8f9)](https://portfolio-2026.andyrasoanaivo43.workers.dev/)
+[![Email](https://img.shields.io/badge/✉️_CONTACT-101827?style=for-the-badge&logo=gmail&logoColor=f6cf73)](mailto:andyrasoanaivo43@gmail.com)
+[![Followers](https://img.shields.io/github/followers/Noctis43?style=for-the-badge&logo=github&color=101827&labelColor=101827&label=FOLLOWERS&logoColor=f6cf73)](https://github.com/Noctis43)
+[![Visitors](https://komarev.com/ghpvc/?username=Noctis43&style=for-the-badge&color=101827&label=VISITEURS)](https://github.com/Noctis43)
 
-## À propos
+</div>
 
-Étudiant en **Licence 3 Informatique**, spécialisé en **Génie logiciel** à l'ESMIA Innovation.
+<!-- ╰─────────────────────────────── HERO ───────────────────────────────╯ -->
 
-Passionné par le développement logiciel, je m'intéresse particulièrement à la conception et à la réalisation d'applications Web et Desktop, à l'architecture logicielle et au développement Backend.
+## <img src="https://skillicons.dev/icons?i=figma" width="28" /> À propos
 
-Je recherche un **stage de 6 mois en développement Full-Stack / logiciel** afin de mettre en pratique mes connaissances, renforcer mes compétences techniques et contribuer à des projets au sein d'une équipe.
+<table>
+  <tr>
+    <td width="68%">
+      Étudiant en <b>Licence 3 Informatique — SIO</b>, spécialisé en <b>Génie logiciel</b> à l'<b>ESMIA Innovation</b>. Passionné par la conception et la réalisation d'applications Web & Desktop, l'architecture logicielle et le développement Backend.
+      <br/><br/>
+      Je recherche un <b>stage de 6 mois en développement Full-Stack / logiciel</b> pour transformer des besoins réels en solutions fiables, maintenables et utiles.
+    </td>
+    <td width="32%">
+      <b>👤 Profil</b><br/>
+      RASOANAIVO Andriantsoa Andy<br/><br/>
+      <b>🎓 Formation</b><br/>
+      Licence 3 Informatique · SIO<br/><br/>
+      <b>📍 Localisation</b><br/>
+      Madagascar 🇲🇬
+    </td>
+  </tr>
+</table>
 
-- **Nom :** RASOANAIVO Andriantsoa Andy
-- **Formation :** Licence 3 Informatique – SIO
-- **Spécialisation :** Génie logiciel
-- **Établissement :** ESMIA Innovation
-- **Localisation :** Madagascar 🇲🇬
-- **Portfolio :** [Découvrir mon portfolio](https://portfolio-2026.andyrasoanaivo43.workers.dev/)
-- **Email :** [andyrasoanaivo43@gmail.com](mailto:andyrasoanaivo43@gmail.com)
-
----
-
-## Compétences techniques
-
-### Langages
-
-<p><img src="https://skillicons.dev/icons?i=java,js,ts,python" alt="Java, JavaScript, TypeScript et Python"/></p>
-
-`Java` `JavaScript` `TypeScript` `Python` `SQL`
-
-### Backend & API
-
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,spring,django" alt="Node.js, Express, Spring et Django"/></p>
-
-- Node.js & Express
-- Java EE (JSP, Servlets)
-- Spring Boot
-- Django
-- API REST
-
-### Frontend
-
-<p><img src="https://skillicons.dev/icons?i=react,vite,angular,html,css" alt="React, Vite, Angular, HTML et CSS"/></p>
-
-- React & Vite
-- Angular
-- HTML5 & CSS3
-
-### Bases de données & ORM
-
-<p><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma" alt="MySQL, PostgreSQL, SQLite et Prisma"/></p>
-
-- MySQL
-- PostgreSQL
-- SQLite
-- Prisma ORM
-- Hibernate
-
-### Architecture & Conception
-
-- UML
-- Merise
-- Architecture MVC
-- Programmation orientée objet
-- Conception et modélisation de bases de données
-
-### Outils & Technologies
-
-<p><img src="https://skillicons.dev/icons?i=git,github,docker,linux,electron,redis" alt="Git, GitHub, Docker, Linux, Electron et Redis"/></p>
-
-- Git & GitHub
-- Electron
-- Socket.IO
-- Redis
+> [!IMPORTANT]
+> **Disponible pour un stage de 6 mois** — Full-Stack, Software Engineering ou développement Backend.
 
 ---
 
-## Projets réalisés
+## <img src="https://skillicons.dev/icons?i=vscode" width="28" /> Stack technique
 
-### HoTia — Plateforme de rencontres
+<div align="center">
 
-Application Web de rencontres conçue pour les utilisateurs malagasy.
+| Domaines | Technologies |
+|:---:|:---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,js,ts,python" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,angular,html,css" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,prisma" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,electron,redis" /> |
 
-**Fonctionnalités :**
+</div>
 
-- Gestion des utilisateurs et des profils.
-- Recherche et mise en relation.
-- Gestion des préférences.
-- Interactions entre utilisateurs.
+<div align="center">
 
-**Technologies :** Java, Java EE, JSP, Servlets, MySQL.
+`Java EE` `JSP` `Servlets` `Spring Boot` `Hibernate` `REST API` `Socket.IO`
+`MVC` `UML` `Merise` `OOP` `PostgreSQL` `Prisma ORM` `Redis`
 
----
-
-### ImmoPlan — Plateforme immobilière Web & Desktop
-
-Application immobilière permettant de faciliter la recherche, la gestion et la mise en relation entre propriétaires et personnes intéressées par des biens immobiliers.
-
-**Fonctionnalités :**
-
-- Gestion des annonces de vente et de location.
-- Recherche personnalisée par critères.
-- Suivi des visites et des favoris.
-- Messagerie directe avec les propriétaires.
-- Carte interactive avec Leaflet.
-- Suggestions personnalisées.
-
-**Technologies :** TypeScript, React, Vite, Node.js, Express, Electron, PostgreSQL, Redis, Socket.IO, Cloudinary.
-
-
-## Qualités personnelles
-
-- Rigueur et sens des responsabilités.
-- Organisation.
-- Persévérance.
-- Capacité d'adaptation.
-- Communication et travail d'équipe.
+</div>
 
 ---
 
-## Langues
+## <img src="https://skillicons.dev/icons?i=github" width="28" /> Projets sélectionnés
 
-| Langue   | Niveau            |
-| -------- | ----------------- |
-| Français | Intermédiaire     |
-| Anglais  | Intermédiaire     |
-| Malagasy | Langue Maternel   |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💞 HoTia — Plateforme de rencontres</h3>
+      Application Web de rencontres pensée pour les utilisateurs malagasy.
+      <br/><br/>
+      <b>Fonctionnalités</b>
+      <ul>
+        <li>Gestion des utilisateurs & profils</li>
+        <li>Recherche et mise en relation</li>
+        <li>Préférences & interactions</li>
+      </ul>
+      <br/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Java_EE-007396?style=flat-square&logo=eclipseadoptium&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏠 ImmoPlan — Immobilier Web & Desktop</h3>
+      Plateforme de recherche et de gestion immobilière reliant propriétaires et acquéreurs.
+      <br/><br/>
+      <b>Fonctionnalités</b>
+      <ul>
+        <li>Annonces & recherche avancée</li>
+        <li>Visites, favoris & messagerie</li>
+        <li>Carte Leaflet & suggestions personnalisées</li>
+      </ul>
+      <br/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=0a1020"/>
+      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Activité GitHub
+## <img src="https://img.icons8.com/fluency/48/source-code.png" width="28" /> Compétences & langues
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Noctis43&show_icons=true&bg_color=f3efe7&title_color=2b2b29&text_color=6b6760&icon_color=9a8a64&border_color=d9d1bd" height="165" alt="GitHub statistiques"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noctis43&layout=compact&bg_color=f3efe7&title_color=2b2b29&text_color=6b6760&border_color=d9d1bd" height="165" alt="Langages les plus utilisés"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Noctis43&background=f3efe7&border=d9d1bd&ring=9a8a64&fire=9a8a64&currStreakNum=2b2b29&sideNums=2b2b29&currStreakLabel=9a8a64&sideLabels=6b6760&dates=6b6760" alt="Séquence de contributions GitHub"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Qualités</h3>
+      <blockquote>
+        <b>Rigueur</b> · Organisation · Persévérance<br/>
+        Adaptabilité · Communication · Travail d'équipe
+      </blockquote>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 Langues</h3>
+      <blockquote>
+        🇫🇷 <b>Français</b> — Intermédiaire<br/>
+        🇬🇧 <b>Anglais</b> — Intermédiaire<br/>
+        🇲🇬 <b>Malagasy</b> — Langue maternelle
+      </blockquote>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Me contacter
+## <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="28" /> Activité GitHub
 
-<p align="center">
-  <a href="mailto:andyrasoanaivo43@gmail.com">
-    <img src="https://img.shields.io/badge/Me_contacter-2b2b29?style=for-the-badge&logo=gmail&logoColor=c9b98a" alt="Me contacter"/>
-  </a>
-  <a href="https://portfolio-2026.andyrasoanaivo43.workers.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-c9b98a?style=for-the-badge&logo=googlechrome&logoColor=2b2b29" alt="Portfolio"/>
-  </a>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Noctis43&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=101827&title_color=67e8f9&text_color=e5eef7&icon_color=f6cf73" height="170" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noctis43&layout=compact&theme=tokyonight&hide_border=true&bg_color=101827&title_color=67e8f9&text_color=e5eef7" height="170" alt="Most used languages"/>
+</div>
 
-<p align="center">
-  <i>Software Development · Full-Stack · Génie logiciel</i><br/>
-  Madagascar 🇲🇬
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Noctis43&theme=tokyonight&hide_border=true&background=101827&ring=f6cf73&fire=f6cf73&currStreakNum=67e8f9&sideNums=e5eef7&currStreakLabel=67e8f9&sideLabels=8296ac&dates=8296ac" width="96%" alt="GitHub contribution streak"/>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake"/>
+  </picture>
+</div>
+
+---
+
+<div align="center">
+
+### 📬 Construisons quelque chose d'excellent
+
+[![Portfolio](https://img.shields.io/badge/VOIR_MON_PORTFOLIO-67e8f9?style=for-the-badge&logo=googlechrome&logoColor=101827)](https://portfolio-2026.andyrasoanaivo43.workers.dev/)
+[![Email](https://img.shields.io/badge/ÉCRIVEZ-MOI-f6cf73?style=for-the-badge&logo=gmail&logoColor=101827)](mailto:andyrasoanaivo43@gmail.com)
+
+<br/>
+
+<b>Full-Stack Development · Software Engineering · Backend Architecture</b>
+
+<sub><i>Code with purpose. Build with rigor. Ship with confidence.</i></sub>
+
+</div>
