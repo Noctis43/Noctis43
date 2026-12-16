@@ -142,7 +142,7 @@
 
 <div align="center">
   <a href=".github/workflows/snake.yml">
-    <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake — generated daily by the snake workflow"/>
+    <img src="https://raw.githubusercontent.com/Noctis43/Noctis43/output/snake.svg" width="100%" alt="GitHub contribution snake — thème sombre à contraste élevé, généré quotidiennement par le workflow"/>
   </a>
   <sub>Snake des contributions généré quotidiennement par le <a href=".github/workflows/snake.yml">workflow GitHub Actions</a>.</sub>
 </div>
